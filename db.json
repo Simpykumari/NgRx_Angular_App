@@ -1,0 +1,29 @@
+{
+  "books": [
+    {
+      "id": "1",
+      "name": "Harry Potter and the Philosopher's Stone",
+      "author": "J. K. Rowling",
+      "cost": 520
+    },
+    {
+      "id": "2",
+      "author": "Lewis Carroll",
+      "name": "Alice's Adventures in Wonderland",
+      "cost": 340
+    },
+    {
+      "id": "vCm7KG6roLk",
+      "author": "Simpy",
+      "name": "Love Story",
+      "cost": 50
+    },
+    {
+      "id": "IkQR7R95ecw",
+      "author": "",
+      "name": "",
+      "cost": 0
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
